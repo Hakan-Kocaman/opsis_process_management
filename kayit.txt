@@ -1,0 +1,3 @@
+# Akıllı Sera ölçüm kaydı (FIFO: mypipe)
+[t= 1 sn] #1 SICAKLIK    17.4 °C 
+# Toplam: 1 ölçüm, 0 alarm, 0 sıra hatası
